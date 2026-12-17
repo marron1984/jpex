@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T20:22:03.050Z",
+  "updatedAt": "2026-12-17T23:46:24.310Z",
   "runner": "github-actions",
   "markets": {
     "spot": {
       "ok": true,
       "url": "https://www.jepx.jp/market/excel/spot_2026.csv",
       "via": "pattern",
-      "bytes": 3283192,
+      "bytes": 3283913,
       "attempts": 1
     },
     "intraday": {
       "ok": true,
       "url": "https://www.jepx.jp/market/excel/im_trade_summary_2026.csv",
       "via": "pattern",
-      "bytes": 678984,
+      "bytes": 679367,
       "attempts": 3
     },
     "forward": {
