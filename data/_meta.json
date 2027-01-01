@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-31T21:44:19.036Z",
+  "updatedAt": "2027-01-01T02:30:26.743Z",
   "runner": "github-actions",
   "markets": {
     "spot": {
       "ok": true,
       "url": "https://www.jepx.jp/market/excel/spot_2026.csv",
       "via": "pattern",
-      "bytes": 3462398,
-      "attempts": 1
+      "bytes": 3471097,
+      "attempts": 2
     },
     "intraday": {
-      "ok": true,
-      "url": "https://www.jepx.jp/market/excel/im_trade_summary_2026.csv",
-      "via": "pattern",
-      "bytes": 716012,
-      "attempts": 3
+      "ok": false,
+      "attempts": 5,
+      "lastError": "status 404",
+      "keptPrevious": true,
+      "previousAt": "2026-12-31T21:44:19.036Z"
     },
     "forward": {
       "ok": false,
-      "attempts": 14,
+      "attempts": 15,
       "lastError": "status 404",
       "keptPrevious": false,
       "previousAt": null
@@ -32,7 +32,7 @@
     },
     "fip": {
       "ok": false,
-      "attempts": 20,
+      "attempts": 21,
       "lastError": "status 404",
       "keptPrevious": false,
       "previousAt": null
